@@ -1,0 +1,33 @@
+record_id,department,room_id,kind,status,due_date,priority,room_status
+EC-01,Engineering,H-101,maintenance,open,2026-12-06,medium,occupied
+EC-02,Engineering,H-102,maintenance,open,2026-12-05,medium,out_of_service
+EC-03,Engineering,H-103,maintenance,resolved,2026-12-04,high,available
+EC-04,Rooms Care,H-104,housekeeping,completed,2026-12-04,low,available
+EC-05,Rooms Care,H-105,housekeeping,in_progress,2026-12-05,medium,available
+EC-06,Revenue Desk,NA,payment,paid,2026-12-04,low,n/a
+EC-07,Revenue Desk,NA,payment,outstanding,2026-12-05,medium,n/a
+EC-08,Guest Operations,H-108,incident,resolved,2026-12-04,high,occupied
+EC-09,Guest Operations,H-109,incident,open,2026-12-04,medium,occupied
+EC-10,Engineering,H-110,maintenance,open,2026-12-04,medium,occupied
+EC-11,Engineering,H-111,maintenance,in_progress,2026-12-04,low,out_of_service
+EC-12,Engineering,H-112,maintenance,in_progress,2026-12-06,high,available
+EC-13,Engineering,H-113,maintenance,open,2026-12-05,low,available
+EC-14,Engineering,H-114,maintenance,open,2026-12-04,high,available
+EC-15,Rooms Care,H-115,housekeeping,pending,2026-12-04,medium,occupied
+EC-16,Rooms Care,H-116,housekeeping,in_progress,2026-12-04,high,available
+EC-17,Revenue Desk,NA,payment,outstanding,2026-12-04,medium,n/a
+EC-18,Guest Operations,H-118,incident,open,2026-12-06,high,occupied
+EC-19,Guest Operations,H-119,incident,investigating,2026-12-04,high,out_of_service
+EC-20,Engineering,,maintenance,open,2026-12-04,medium,occupied
+EC-21,Engineering,H-121,maintenance,open,2026-02-29,medium,occupied
+EC-22,Engineering,H-122,maintenance,open,20261204,medium,occupied
+EC-23,Engineering,H-123,maintenance,completed,2026-12-04,high,available
+EC-24,Guest Operations,H-124,incident,open,2026-12-05,urgent,occupied
+EC-25,Rooms Care,H-125,housekeeping,pending,2026-12-04,medium,clean
+EC-26,Guest Operations,H-126,concierge,open,2026-12-05,low,occupied
+EC-27,=CMD(),H-127,maintenance,open,2026-12-04,medium,occupied
+EC-28,Engineering,H 128,maintenance,open,2026-12-04,medium,occupied
+EC-29,Engineering,H-129,maintenance,open,2026-12-04,medium,occupied,extra
+EC-DUP,Engineering,H-130,maintenance,open,2026-12-04,medium,occupied
+ec-dup,Engineering,H-131,maintenance,open,2026-12-04,medium,occupied
+EC-32,Rooms Care,H-132,housekeeping,pending,2026-12-06,high,occupied

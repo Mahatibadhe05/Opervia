@@ -1,0 +1,6 @@
+{
+  "name": "Opervia — Hotel Operations Exception Dashboard",
+  "description": "Responsive hospitality operations exception dashboard for reviewing guest feedback, triaging critical and warning findings, configuring analysis runs, and approving management notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

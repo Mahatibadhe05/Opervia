@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#69455C"
+backgroundColor = "#F8F2EB"
+secondaryBackgroundColor = "#F0E5DA"
+textColor = "#211827"
+
+[theme.sidebar]
+backgroundColor = "#211827"
+secondaryBackgroundColor = "#372639"
+textColor = "#FFF6EB"
+
+[server]
+maxUploadSize = 5
