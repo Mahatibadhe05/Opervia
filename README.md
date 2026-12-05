@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35909828/README.md)
 # Opervia — Hotel Operations Exception & Briefing Agent
 
 **Opervia** is an AI-assisted spreadsheet workflow automation agent built as an AI engineering internship portfolio project. It validates hotel operations records, flags exceptions, computes verified metrics, drafts management status notes, and requires human approval before exporting reports.
